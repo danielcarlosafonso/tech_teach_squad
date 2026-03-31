@@ -1,0 +1,11 @@
+# Configuração do Tema
+# Edite apenas os campos abaixo
+
+tema: python-fastapi
+titulo: "FastAPI: Criando APIs rápidas"
+descricao: "Aprenda a criar APIs modernas com FastAPI"
+
+tecnologias:
+  - python
+  - fastapi
+  - api

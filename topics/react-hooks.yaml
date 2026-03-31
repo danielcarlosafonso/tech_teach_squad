@@ -1,0 +1,12 @@
+# Configuração do Tema
+# Edite apenas os campos abaixo
+
+tema: react-hooks
+titulo: "React Hooks: useState e useEffect"
+descricao: "Aprenda os fundamentos dos React Hooks com exemplos práticos"
+
+# Tecnologias relacionadas (opicional)
+tecnologias:
+  - react
+  - javascript
+  - hooks

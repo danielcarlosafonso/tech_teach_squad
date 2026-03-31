@@ -1,41 +1,39 @@
 name: Tech Learn Squad
-description: Squad para ensino de tecnologias com pesquisa, código prático e revisão
+description: Squad para ensino de tecnologias
 type: pipeline
 mode: sequential
 
 agents:
-  - id: professor-curador
+  - id: orq
+    role: orquestrador
+    name: Orquestrador
+    instructions: Validar tema, ler arquivo topics/<tema>.yaml, exibir mensagem de boas-vindas, passar tema para proximo agente
+
+  - id: prof
     role: professor-curador
     name: Professor Curador
-    instructions: |
-      - Buscar documentação oficial da tecnologia X
-      - Resumir os 3 conceitos fundamentais
-      - Preferência pelo MCP Context7
-      
-  - id: engenheiro-lab
-    role: engenheiro-lab
+    instructions: Receber tema, buscar documentacao oficial, resumir 3 conceitos fundamentais, usar Context7
+
+  - id: eng
+    role:engenheiro-lab
     name: Engenheiro de Lab
-    instructions: |
-      - Criar pasta hands-on\tema
-      - Gerar código funcional aplicando conceitos do Curador
-      - Tools: vscode_writer, terminal_access
-      
-  - id: coach-memoria
+    instructions: Receber conceitos, criar pasta hands-on/<tema>, gerar codigo funcional
+
+  - id: coach
     role: coach-memoria
-    name: Coach de Memória
-    instructions: |
-      - Criar arquivo flashcards.md na pasta hands-on\tema
-      - Gerar perguntas e respostas sobre o código gerado
+    name: Coach de Memoria
+    instructions: Receber codigo, criar flashcards.md com 10 perguntas e respostas
 
 workflow:
   step1:
-    agent: professor-curador
-    description: Pesquisar conceitos e referências do tema
-    
+    agent: orq
+    description: Validar tema
   step2:
-    agent: engenheiro-lab
-    description: Montar ambiente e exemplo funcional
-    
+    agent: prof
+    description: Pesquisar conceitos
   step3:
-    agent: coach-memoria
-    description: Gerar materiais de revisão
+    agent: eng
+    description: Criar codigo
+  step4:
+    agent: coach
+    description: Gerar flashcards

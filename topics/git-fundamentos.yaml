@@ -1,0 +1,9 @@
+# Configuração do Tema
+
+tema: git-fundamentos
+titulo: "Git: Principais Comandos e Conceitos"
+descricao: "Aprenda os comandos essenciais do Git para controle de versão"
+
+tecnologias:
+  - git
+  - versionamento

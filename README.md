@@ -29,36 +29,43 @@ Gera flashcards com perguntas e respostas para fixação do conhecimento.
 - Node.js 18+
 - NPM ou Yarn
 
-### Executar a Squad
+### 1. Escolha um Tema
 
-Diga o tema que deseja aprender:
+Os temas disponíveis estão na pasta `topics/`:
+- `react-hooks.yaml` - React Hooks
+- `python-fastapi.yaml` - FastAPI
+
+### 2. Crie um Novo Tema
+
+Copie o template de exemplo:
+
+```batch
+copy topics\exemplo.yaml topics\meu-tema.yaml
+```
+
+Edite o arquivo com as informações do tema.
+
+### 3. Execute a Squad
+
+```batch
+run.bat <tema>
+```
+
+Exemplo:
+
+```batch
+run.bat react-hooks
+```
+
+### 4. Ver Resultados
+
+Os arquivos serão gerados em:
 
 ```
-"Quero aprender TypeScript Generics"
-"Teach me Docker containers"
-"Python async/await"
-```
-
-A squad executará automaticamente:
-1. Pesquisará os conceitos
-2. Criará código hands-on
-3. Gerará flashcards
-
-### Ver Resultados
-
-Após a execução, os arquivos ficam em:
-
-```
-squads/educacao/tech-learn/agentes/tech-teach-squad/
-├── _memory/
-│   ├── memories.md      # Histórico de tecnologias
-│   └── conceitos.md     # Conceitos do último tema
-├── hands-on/
-│   ├── README.md       # Tutorial do projeto
-│   ├── flashcards.md   # Cards de revisão
-│   └── components/     # Código funcional
-└── output/
-    └── step-XX.md      # Outputs de cada passo
+hands-on/
+└── <tema>/
+    ├── codigo.js      (código funcional)
+    └── flashcards.md  (perguntas de revisão)
 ```
 
 ## Fluxo de Trabalho

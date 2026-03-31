@@ -1,0 +1,18 @@
+# Tech Teach Squad - Configuração Global
+
+# Idioma padrão
+idioma: pt-BR
+
+# Pasta onde os temas serão criados
+pasta_temas: topics
+
+# Pasta onde os hands-on serão gerados
+pasta_hands_on: hands-on
+
+# Tema padrão (usado se nenhum for especificado)
+tema_default: react-hooks
+
+# Configurações de output
+output:
+  mostrar_progresso: true
+  verbose: false

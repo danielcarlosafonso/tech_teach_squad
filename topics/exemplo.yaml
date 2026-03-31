@@ -1,0 +1,11 @@
+# Template de Tema - Copie este arquivo e edite
+# Nome do arquivo: topics/<seu-tema>.yaml
+
+tema: nome-do-tema
+titulo: "Título do Aprendizado"
+descricao: "Descrição breve do que será aprendido"
+
+# Tecnologias relacionadas (opicional)
+tecnologias:
+  - tech1
+  - tech2
