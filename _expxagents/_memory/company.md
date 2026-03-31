@@ -2,18 +2,18 @@
 # Company Profile
 
 ## Company
-- **Name:**
+- **Name:** Tech Teach Squad
 - **Website:**
-- **Sector:**
-- **Description:**
+- **Sector:** Educação/Tech
+- **Description:** Plataforma de educação tecnológica com agentes de IA para ensino de tecnologias
 
 ## Target Audience
-- **Primary:**
-- **Secondary:**
+- **Primary:** Desenvolvedores e estudantes de tecnologia
+- **Secondary:** Profissionais que querem aprender novas tecnologias
 
 ## Tone of Voice
-- **Style:**
-- **Keywords:**
+- **Style:** Técnico mas acessível, didático
+- **Keywords:** educação, tecnologia, aprendizado, hands-on
 
 ## Social Media
 - **Instagram:**
@@ -22,4 +22,6 @@
 - **YouTube:**
 
 ## Products/Services
--
+- Agentes de IA para ensino de tecnologia
+- Hands-on práticos
+- Flashcards para revisão
