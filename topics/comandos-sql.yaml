@@ -1,0 +1,12 @@
+name: Comandos SQL
+description: Aprenda os principais comandos SQL para manipulação de banco de dados
+categoria: banco-de-dados
+tags:
+  - sql
+  - mysql
+  - postgresql
+  - sqlite
+  - consultas
+  - crud
+objetivo: Dominar os comandos fundamentais de SQL para manipulação de dados
+nivel: iniciante
